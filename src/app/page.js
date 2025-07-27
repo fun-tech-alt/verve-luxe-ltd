@@ -317,27 +317,27 @@ const features = [
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
-    destination: "Santorini, Greece",
-    avatar: "/user1.jpg",
+    name: " Marcus Kariuki",
+    destination: "Diani Beach, Kenya",
+    avatar: "",
     rating: 5,
     comment:
-      "Our trip to Santorini was absolutely magical! The accommodations were perfect, and the itinerary allowed us to experience everything we wanted. Will definitely book with them again!",
+      "Our trip to Diani was absolutely magical! The accommodations were perfect, and the itinerary allowed us to experience everything we wanted. Will definitely book with them again!",
   },
   {
-    name: "Michael Chen",
-    destination: "Tokyo, Japan",
-    avatar: "/user2.jpg",
+    name: "Rose",
+    destination: "Amboseli, Kenya",
+    avatar: "",
     rating: 5,
     comment:
-      "The attention to detail was impressive. Our guide was knowledgeable and friendly, making our Tokyo experience unforgettable. Highly recommend their services!",
+      "The attention to detail was impressive. Our guide was knowledgeable and friendly, making our experience unforgettable. Highly recommend their services!",
   },
   {
-    name: "Emma Rodriguez",
-    destination: "Bali, Indonesia",
-    avatar: "/user3.jpg",
+    name: "Peter",
+    destination: "Manyara, Tz",
+    avatar: "",
     rating: 4,
     comment:
-      "Beautiful accommodations and excellent service throughout our stay in Bali. The only reason for 4 stars is that one excursion was canceled, but they quickly arranged an alternative.",
+      "Beautiful accommodations and excellent service throughout our stay in Tanzania.",
   },
 ];

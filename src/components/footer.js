@@ -8,7 +8,7 @@ import {
   Phone,
   MapPin,
 } from "lucide-react";
-
+import { SiTiktok } from "react-icons/si"; 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -22,25 +22,26 @@ export default function Footer() {
               Verve Luxe Scenic Adventures
             </h3>
             <p className="mb-4 text-gray-400">
-              It’s time to take a break, relax, and learn about leisure…at Verve Luxe Scenic  we say “Adventure awaits you!”
+              It’s time to take a break, relax, and learn about leisure…at Verve
+              Luxe Scenic we say “Adventure awaits you!”
             </p>
             <div className="flex space-x-4">
-              <Link href="#" className="text-gray-400 hover:text-teal-400">
+              <Link href="https://www.facebook.com/share/1B9G6SFfgf/" className="text-gray-400 hover:text-teal-400">
                 <Facebook className="h-5 w-5" />
                 <span className="sr-only">Facebook</span>
               </Link>
-              <Link href="#" className="text-gray-400 hover:text-teal-400">
-                <Twitter className="h-5 w-5" />
-                <span className="sr-only">Twitter</span>
+              <Link href="https://www.tiktok.com/@its_verveluxeadventures" className="text-gray-400 hover:text-teal-400">
+                <SiTiktok className="h-5 w-5" />
+                <span className="sr-only">TikTok</span>
               </Link>
-              <Link href="#" className="text-gray-400 hover:text-teal-400">
+              <Link href="https://www.instagram.com/verveluxescenicadventures/?hl=en" className="text-gray-400 hover:text-teal-400">
                 <Instagram className="h-5 w-5" />
                 <span className="sr-only">Instagram</span>
               </Link>
-              <Link href="#" className="text-gray-400 hover:text-teal-400">
+              {/* <Link href="#" className="text-gray-400 hover:text-teal-400">
                 <Youtube className="h-5 w-5" />
                 <span className="sr-only">YouTube</span>
-              </Link>
+              </Link> */}
             </div>
           </div>
 
@@ -52,8 +53,7 @@ export default function Footer() {
                   Home
                 </Link>
               </li>
-              <li>
-              </li>
+              <li></li>
               <li>
                 <Link
                   href="/packages"
@@ -86,9 +86,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 text-teal-500 mr-2 mt-0.5" />
-                <span className="text-gray-400">
-                  Nairobi, Kenya.
-                </span>
+                <span className="text-gray-400">Nairobi, Kenya.</span>
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 text-teal-500 mr-2" />
@@ -96,12 +94,12 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Mail className="h-5 w-5 text-teal-500 mr-2" />
-                <span className="text-gray-400">deals@verveluxescenicadventures.com</span>
+                <span className="text-gray-400">
+                  deals@verveluxescenicadventures.com
+                </span>
               </li>
             </ul>
           </div>
-
-         
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">

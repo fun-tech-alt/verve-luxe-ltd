@@ -15,7 +15,7 @@ export default function Header() {
   const routes = [
     { name: "Home", path: "/" },
     { name: "About Us", path: "/about" },
-     { name: "Local Travels", path: "/destinations" },
+    { name: "Local Travels", path: "/destinations" },
     { name: "Packages", path: "/packages" },
     { name: "Contact", path: "/contact" },
   ];
@@ -24,7 +24,9 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-white">
       <div className="flex h-16 items-center justify-between px-4 md:px-10">
         <Link href="/" className="flex items-center gap-2">
-          <span className="text-2xl font-bold text-teal-600">Verve Luxe Scenic Adventures</span>
+          <span className="text-2xl font-bold text-teal-600">
+            Verve Luxe Scenic Adventures
+          </span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -47,9 +49,11 @@ export default function Header() {
             <Phone className="h-4 w-4 text-teal-600" />
             <span className="text-sm font-medium">+254 743 311 700</span>
           </div>
-          <Button className="bg-teal-600 hover:bg-teal-700 cursor-pointer text-base">
-            Explore Now
-          </Button>
+          <Link href="/packages" >
+            <Button className="bg-teal-600 hover:bg-teal-700 cursor-pointer text-base">
+              Explore Now
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile Navigation */}
@@ -74,9 +78,11 @@ export default function Header() {
                   {route.name}
                 </Link>
               ))}
-              <Button className="mt-4 bg-teal-600 hover:bg-teal-700">
-                Explore Now
-              </Button>
+              <Link href="/packages">
+                <Button className="mt-4 bg-teal-600 hover:bg-teal-700">
+                  Explore Now
+                </Button>
+              </Link>
             </nav>
           </SheetContent>
         </Sheet>
