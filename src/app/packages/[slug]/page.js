@@ -65,7 +65,7 @@ export default async function PackageDetails({ params }) {
         </ul>
       )}
       <div className="text-xl font-bold text-teal-600 mb-4">
-        ${" "}
+       from ${" "}
         {typeof pkg.price === "number"
           ? pkg.price.toLocaleString()
           : "Call for more information"}

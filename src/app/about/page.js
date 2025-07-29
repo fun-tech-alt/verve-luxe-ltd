@@ -114,14 +114,17 @@ export default function AboutPage() {
                 </div>
               </div> */}
             </div>
-            <div className="relative h-[500px] rounded-xl overflow-hidden">
-              <Image
-                src="/travel-team-action.webp"
-                alt="Our team in action"
-                fill
-                className="object-cover"
-              />
-            </div>
+        <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden">
+  <Image
+    src="/verve-luxe-logo.png"
+    alt="Our team in action"
+    fill
+    className="object-cover"
+    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+    priority
+  />
+</div>
+
           </div>
         </div>
       </section>

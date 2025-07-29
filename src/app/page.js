@@ -317,7 +317,7 @@ const features = [
 
 const testimonials = [
   {
-    name: " Marcus Kariuki",
+    name: " Mark",
     destination: "Diani Beach, Kenya",
     avatar: "",
     rating: 5,

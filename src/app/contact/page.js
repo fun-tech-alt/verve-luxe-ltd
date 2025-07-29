@@ -136,9 +136,4 @@ const faqs = [
     answer:
       "Our cancellation policy varies depending on the destination and package. Generally, cancellations made 60+ days before departure receive a full refund minus a small administrative fee. Please refer to the specific terms for your booking or contact us for details.",
   },
-  {
-    question: "Do you offer travel insurance?",
-    answer:
-      "Yes, we offer comprehensive travel insurance options to protect your trip investment. We strongly recommend purchasing travel insurance for all international trips.",
-  },
 ];
