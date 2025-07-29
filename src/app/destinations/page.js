@@ -122,7 +122,7 @@ export default function DestinationsPage() {
             </h2>
             <p className="text-xl text-gray-600 mb-8">
               Our travel experts can create a custom itinerary tailored to your
-              preferences and budget.
+              preferences and budget.Call us for more information.
             </p>
             <Link href="/contact">
               <Button
