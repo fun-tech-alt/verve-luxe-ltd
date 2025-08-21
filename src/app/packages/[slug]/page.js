@@ -4,6 +4,7 @@ import Image from "next/image";
 import { MapPin, Calendar } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { MessageCircle } from "lucide-react";
 
 export async function generateStaticParams() {
   return allPackages.map((pkg) => ({ slug: pkg.slug }));
@@ -65,16 +66,21 @@ export default async function PackageDetails({ params }) {
         </ul>
       )}
       <div className="text-xl font-bold text-teal-600 mb-4">
-       from ${" "}
+        from ${" "}
         {typeof pkg.price === "number"
           ? pkg.price.toLocaleString()
           : "Call for more information"}
       </div>
-      <Link href="/contact">
+      <Link
+        href="https://wa.me/254743311700"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <Button
-          size="lg"
-          className="bg-teal-600 hover:bg-teal-700 cursor-pointer"
+          variant="outline"
+          className="flex items-center gap-2 border-green-600 text-green-600 hover:bg-green-50"
         >
+          <MessageCircle className="h-5 w-5" />
           Book Now
         </Button>
       </Link>

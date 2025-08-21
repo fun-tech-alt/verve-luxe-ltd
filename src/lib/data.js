@@ -204,8 +204,8 @@ export const allDestinations = [
     popular: true,
     description: [
       "Half board meal plan",
-      "Return transfers",
-      "",
+      "Return flight tickets",
+      "Return airport transfers from Malindi airstrip",
     ],
   },
 
@@ -270,9 +270,17 @@ export const allDestinations = [
     popular: false,
     description: ["Full board meal plan"],
   },
+    {
+    location: "Nairobi",
+    image: "/local-nairobi-travel.jpg",
+    duration: "1 Night Accomodation",
+    price: 5000,
+    popular: false,
+    description: ["Bed and Breakfast"],
+  },
   {
     location: "Samburu",
-    image: "/local-samburu-travel.jpg",
+    image: "/local-samburu.jpg",
     duration: "2 Nights Accomodation",
     price: 29000,
     popular: false,

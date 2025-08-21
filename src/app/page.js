@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Mail } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 
 export default function Home() {
   return (
@@ -130,12 +131,17 @@ export default function Home() {
                   </div>
 
                   <div className="mt-4 flex justify-end">
-                    <Link href="/contact">
+                    <Link
+                      href="https://wa.me/254743311700"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <Button
                         variant="outline"
-                        className="border-teal-600 cursor-pointer text-teal-600 hover:bg-teal-50"
+                        className="flex items-center gap-2 border-green-600 text-green-600 hover:bg-green-50"
                       >
-                        Call to Book
+                        <MessageCircle className="h-5 w-5" />
+                        Book Now
                       </Button>
                     </Link>
                   </div>

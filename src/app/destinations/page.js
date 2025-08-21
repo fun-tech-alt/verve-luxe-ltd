@@ -12,6 +12,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { MessageCircle } from "lucide-react";
+
 
 export default function DestinationsPage() {
   return (
@@ -97,14 +99,19 @@ export default function DestinationsPage() {
                         </span>
                       </p>
                     </div>
-                      <Link href="/contact">
-              <Button
-                size="lg"
-                className="bg-teal-600 cursor-pointer text-base hover:bg-teal-700"
-              >
-                Book Now
-              </Button>
-            </Link>
+                     <Link
+                      href="https://wa.me/254743311700"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Button
+                        variant="outline"
+                        className="flex items-center gap-2 border-green-600 text-green-600 hover:bg-green-50"
+                      >
+                        <MessageCircle className="h-5 w-5" />
+                        Book Now
+                      </Button>
+                    </Link>
                   </div>
                 </CardContent>
               </Card>
